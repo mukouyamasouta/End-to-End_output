@@ -1,0 +1,5 @@
+eval_results/
+__pycache__/
+*.tif
+*.png
+.DS_Store
